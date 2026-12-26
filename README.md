@@ -4,12 +4,15 @@
 >
 > A deterministic physics learning engine where handwritten derivations are parsed into LaTeX, verified step-by-step by an AST math engine, and connected live to a 60 FPS interactive physics simulation.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://axiom-engine-liard.vercel.app)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-Neo--Brutalist-yellow?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
 [![Vitest](https://img.shields.io/badge/Vitest-17%2F17_Passed-green?style=for-the-badge&logo=vitest)](https://vitest.dev/)
 [![Offline First](https://img.shields.io/badge/Zero_API_Keys-100%25_Offline-success?style=for-the-badge)]()
 [![Contributors](https://img.shields.io/badge/Co--Creators-Priya%20%26%20Anurag-FFE600?style=for-the-badge&logo=github&logoColor=black)](https://github.com/priya-kumaricodes/axiom-engine/graphs/contributors)
+
+**🌐 Live Deployment:** [https://axiom-engine-liard.vercel.app](https://axiom-engine-liard.vercel.app) · **🧪 Open Lab Workspace:** [https://axiom-engine-liard.vercel.app/workspace](https://axiom-engine-liard.vercel.app/workspace)
 
 ---
 
